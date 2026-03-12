@@ -1,0 +1,33 @@
+{
+  "agents": {
+    "defaults": {
+      "cliBackends": {
+        "codex-cli": {
+          "command": "/root/.local/bin/codex-bridge-run",
+          "args": [
+            "exec",
+            "--json",
+            "--dangerously-bypass-approvals-and-sandbox",
+            "--skip-git-repo-check"
+          ],
+          "resumeArgs": [
+            "exec",
+            "resume",
+            "{sessionId}",
+            "--dangerously-bypass-approvals-and-sandbox",
+            "--json",
+            "--skip-git-repo-check"
+          ],
+          "output": "jsonl",
+          "resumeOutput": "jsonl",
+          "modelArg": "--model",
+          "imageArg": "--image",
+          "sessionMode": "existing"
+        }
+      },
+      "model": {
+        "primary": "codex-cli/gpt-5.4"
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Host my-server
+  HostName your.server.example
+  User root
+  RemoteForward 7897 127.0.0.1:7897

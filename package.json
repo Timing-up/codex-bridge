@@ -1,0 +1,21 @@
+{
+  "name": "codex-bridge",
+  "version": "0.1.0",
+  "description": "A lightweight bridge for Codex on remote servers with SSH forwarded proxy support.",
+  "license": "MIT",
+  "bin": {
+    "codex-bridge": "./bin/codex-bridge.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "start": "node ./bin/codex-bridge.js",
+    "doctor": "node ./bin/codex-bridge.js doctor",
+    "detect": "node ./bin/codex-bridge.js detect-codex",
+    "status": "node ./bin/codex-bridge.js status",
+    "smoke": "bash ./scripts/smoke-test.sh",
+    "test": "bash ./scripts/smoke-test.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
